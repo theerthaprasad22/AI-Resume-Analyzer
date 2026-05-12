@@ -1,0 +1,1 @@
+export default function ScoreMeter({score=0}){return <div className="text-center"><div className="mx-auto w-40 h-40 rounded-full border-[16px] border-indigo-600 flex items-center justify-center bg-white"><span className="text-4xl font-bold">{score}%</span></div><p className="mt-3 text-slate-600">ATS Score</p></div>}

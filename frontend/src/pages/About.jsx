@@ -1,0 +1,1 @@
+export default function About(){return <div className="max-w-4xl mx-auto p-6"><div className="card"><h1 className="text-3xl font-bold mb-4">About Project</h1><p>AI Resume Analyzer is an MCA end-term web application that parses resumes, extracts skills, calculates ATS score, compares resumes with job descriptions, and gives improvement suggestions.</p></div></div>}
